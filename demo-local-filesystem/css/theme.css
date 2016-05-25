@@ -1,0 +1,71 @@
+body {
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+	background: #0D5F82;
+	color: white;
+	padding: 5px;
+	box-shadow: 8px 8px 8px grey;
+	font-size: 150%;
+}
+
+h2 {
+	color: #0D5F82;
+	border-color: #6FA7BF;
+	border-bottom-width: 2px;
+	border-bottom-style: solid;
+	font-size: 120%;
+}
+
+h3 {
+	border-color: lightgrey;
+	border-bottom-width: 2px;
+	border-bottom-style: solid;
+	font-size: 100%;
+}
+
+code {
+	font-family: "Lucida Console", Monaco, monospace;
+	font-size: 75%;
+	background: #BDBDBD;
+	padding: 10px;
+	margin-left: 10px;
+	/* Preserve newlines */
+	white-space: pre;
+	/* These two ensure horizontal overflow causes a scrollbar. */
+	display: block;
+	overflow: auto;
+
+	border-radius: 5px;
+	box-shadow: 5px 5px 5px grey;
+}
+
+img {
+	/* Image will shrink to fit, but max out at actual size. */
+	max-width: -moz-calc(100% - 20px);
+	max-width: -webkit-calc(100% - 20px);
+	max-width: calc(100% - 20px);
+
+	margin: 10px;
+}
+
+a:link {
+	color: #1282B3;
+	text-decoration: none;
+}
+
+a:visited {
+	color: #1282B3;
+	text-decoration: none;
+}
+
+a:hover {
+	color: red;
+	text-decoration: underline;
+}
+
+a:active {
+	color: red;
+	text-decoration: underline;
+}
